@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "24399877623",
+    "project_id": "resigo-5df93",
+    "storage_bucket": "resigo-5df93.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:24399877623:android:581b347b4b4bd6d7934af2",
+        "android_client_info": {
+          "package_name": "com.example.neww"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBopjyCoBP4_yN0bppsMMLy1CSCDPs2ass"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
